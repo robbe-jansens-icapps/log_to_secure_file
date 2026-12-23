@@ -1,6 +1,6 @@
 name: log_to_secure_file
 description: "A package to save and retrieve logs securely"
-version: 1.0.1
+version: 1.1.0
 homepage: https://github.com/icapps/log_to_secure_file
 
 environment:
@@ -9,14 +9,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  flutter_key_value_file_storage:
-    git:
-      url: https://github.com/robbe-jansens-icapps/flutter_key_value_file_storage.git
-      ref: feature/project-update
+  flutter_key_value_file_storage: ^0.2.0
   flutter_secure_file_storage:
     git:
       url: https://github.com/robbe-jansens-icapps/flutter_secure_file_storage.git
-      ref: feature/project-update
+      ref: feature/swift-package-manager
   flutter_secure_storage: ">=9.0.0 <11.0.0"
 
 dev_dependencies:
